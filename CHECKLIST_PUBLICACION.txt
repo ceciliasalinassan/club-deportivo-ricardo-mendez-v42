@@ -1,0 +1,24 @@
+CHECKLIST PUBLICACIÓN FINAL
+
+1. Crear repositorio nuevo.
+2. Subir todos los archivos de esta carpeta, no el ZIP.
+3. Verificar raíz:
+   - index.html
+   - admin.html
+   - admin/
+   - script.js
+   - styles.css
+   - vercel.json
+   - supabase_setup.sql
+4. Crear proyecto Vercel nuevo.
+5. Probar:
+   - /
+   - /admin.html
+   - /admin/
+6. En Admin → Supabase:
+   URL: https://xzcbdyabzgwfoylipgco.supabase.co
+   Key: sb_publishable_...
+7. Guardar conexión.
+8. Cargar desde Supabase.
+9. Descargar respaldo JSON.
+10. Revisar F12 Console sin errores rojos de la página.
